@@ -1,0 +1,148 @@
+[
+  {
+    "today": {
+      "day": "2026-10-03",
+      "visits": 9714,
+      "tries": 739,
+      "orders": 485,
+      "errors": 201,
+      "conversion": 0.049927939057031086,
+      "payment": 0.6562922868741543,
+      "attempt_rate": 0.0760757669343216,
+      "business_rule": "below floor"
+    },
+    "signals": [
+      {
+        "day": "2026-10-03",
+        "metric": "conversion",
+        "actual": 0.049927939057031086,
+        "baseline": 0.06913335202843754,
+        "sd": 0.00199089320028062,
+        "z": -9.646631456021558,
+        "outlier": true,
+        "alert": true,
+        "history_days": 8
+      },
+      {
+        "day": "2026-10-03",
+        "metric": "payment",
+        "actual": 0.6562922868741543,
+        "baseline": 0.9324415522983129,
+        "sd": 0.004880677949263633,
+        "z": -56.58010389024385,
+        "outlier": true,
+        "alert": true,
+        "history_days": 8
+      }
+    ],
+    "methods": [
+      {
+        "day": "2026-10-03",
+        "method": "Card",
+        "sessions": 3867,
+        "attempts": 294,
+        "paid": 271,
+        "timeouts": 5
+      },
+      {
+        "day": "2026-10-03",
+        "method": "UPI",
+        "sessions": 5847,
+        "attempts": 445,
+        "paid": 214,
+        "timeouts": 196
+      }
+    ],
+    "typical_attempt_rate": 0.07413481224709652
+  },
+  {
+    "today": {
+      "day": "2026-10-16",
+      "visits": 9775,
+      "tries": 284,
+      "orders": 263,
+      "errors": 4,
+      "conversion": 0.02690537084398977,
+      "payment": 0.926056338028169,
+      "attempt_rate": 0.0290537084398977,
+      "business_rule": "below floor"
+    },
+    "signals": [
+      {
+        "day": "2026-10-16",
+        "metric": "conversion",
+        "actual": 0.02690537084398977,
+        "baseline": 0.05118031122099111,
+        "sd": 0.0017476354536495084,
+        "z": -13.890162462834615,
+        "outlier": true,
+        "alert": true,
+        "history_days": 8
+      }
+    ],
+    "methods": [
+      {
+        "day": "2026-10-16",
+        "method": "Card",
+        "sessions": 3964,
+        "attempts": 115,
+        "paid": 108,
+        "timeouts": 1
+      },
+      {
+        "day": "2026-10-16",
+        "method": "UPI",
+        "sessions": 5811,
+        "attempts": 169,
+        "paid": 155,
+        "timeouts": 3
+      }
+    ],
+    "typical_attempt_rate": 0.05489239541270213
+  },
+  {
+    "today": {
+      "day": "2026-10-30",
+      "visits": 10164,
+      "tries": 540,
+      "orders": 490,
+      "errors": 10,
+      "conversion": 0.048209366391184574,
+      "payment": 0.9074074074074074,
+      "attempt_rate": 0.053128689492325853,
+      "business_rule": "above or at floor"
+    },
+    "signals": [
+      {
+        "day": "2026-10-30",
+        "metric": "payment",
+        "actual": 0.9074074074074074,
+        "baseline": 0.9310609157188736,
+        "sd": 0.0044815988110914915,
+        "z": -5.27791739254442,
+        "outlier": true,
+        "alert": true,
+        "history_days": 8
+      }
+    ],
+    "methods": [
+      {
+        "day": "2026-10-30",
+        "method": "Card",
+        "sessions": 4124,
+        "attempts": 219,
+        "paid": 200,
+        "timeouts": 4
+      },
+      {
+        "day": "2026-10-30",
+        "method": "UPI",
+        "sessions": 6040,
+        "attempts": 321,
+        "paid": 290,
+        "timeouts": 6
+      }
+    ],
+    "typical_attempt_rate": 0.05126723952135577
+  }
+]

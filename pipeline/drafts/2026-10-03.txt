@@ -1,0 +1,7 @@
+SIMULATION | 2026-10-03 | Cause unconfirmed
+conversion: 4.99% vs 6.91% typical
+payment: 65.63% vs 93.24% typical
+Payment starts: 7.61% vs 7.41% typical
+Card: 271/294 paid, 5 timeouts
+UPI: 214/445 paid, 196 timeouts
+Check gateway logs and response codes.

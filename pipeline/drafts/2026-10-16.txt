@@ -1,0 +1,6 @@
+SIMULATION | 2026-10-16 | Cause unconfirmed
+conversion: 2.69% vs 5.12% typical
+Payment starts: 2.91% vs 5.49% typical
+Card: 108/115 paid, 1 timeouts
+UPI: 155/169 paid, 3 timeouts
+Check traffic mix, checkout events and recent releases.

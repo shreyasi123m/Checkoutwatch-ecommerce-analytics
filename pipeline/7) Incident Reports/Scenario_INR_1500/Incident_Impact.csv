@@ -1,0 +1,4 @@
+﻿day,metric,volume_basis,volume,baseline_rate,actual_rate,drop_pp,expected_orders,actual_orders,estimated_gap,assumed_aov_inr,scenario_exposure_inr,suggested_owner,scenario
+2026-10-03,payment,tries,739,0.9324415522983129,0.6562922868741543,27.614926542415862,689,485,204,1500,306000,Payments Engineering,Synthetic | cause unconfirmed
+2026-10-16,conversion,visits,9775,0.05118031122099111,0.02690537084398977,2.4274940377001344,500,263,237,1500,355500,Product Analytics,Synthetic | cause unconfirmed
+2026-10-30,payment,tries,540,0.9310609157188736,0.9074074074074074,2.3653508311466176,503,490,13,1500,19500,Payments Operations,Synthetic | cause unconfirmed
