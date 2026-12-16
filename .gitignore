@@ -1,0 +1,8 @@
+.env*
+.venv/
+**/.pbi/
+**/.ipynb_checkpoints/
+**/__pycache__/
+**/ai_drafts/
+*.pbix
+~$*
